@@ -26,4 +26,4 @@ We are currently working only with U.S.-based developers for legal, communicatio
 4. Follow-up  
 
 ## Contact
-DM your email or send to: Projectpantheonos@gmail.com
+Send email to: Projectpantheonos@gmail.com
